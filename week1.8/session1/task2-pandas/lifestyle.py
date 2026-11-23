@@ -1,6 +1,6 @@
 import pandas
 
-data = pandas.read_csv("lifestyle_data.csv")
+data = pandas.read_csv("/workspaces/semester-1-jakesh/week1.8/session1/task2-pandas/lifestyle_data.csv")
 
 # What data type is `data` as output from the `read_csv()` method?
 
@@ -23,3 +23,12 @@ data = pandas.read_csv("lifestyle_data.csv")
 
 # Filter all students with a 'high' stress level, and all the students with a 'low' stress level.
 # Can you work out whether having a higher stress level leads to a higher GPA?
+print (len(data))
+
+total = 0
+for line in data["GPA"] :
+    total = total + line
+
+print(round(total, 2))
+
+data_list = []

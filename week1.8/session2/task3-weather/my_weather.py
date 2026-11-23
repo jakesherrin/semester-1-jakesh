@@ -11,7 +11,7 @@ country="UK"     # country location
 elements = "include=days&elements=tempmax,tempmin,temp"   # request history of temperature data for Leeds
 
 # URL location of the API for time history forecasts
-base = "https://weather.visualcrossing.com/VisualCrossingWebServices/rest/services/timeline/"
+base = "https://weather.visualcrossing.com/VisualCrossingWebServices/rest/services/timeline/current.json?key=54QWCAS8QZT6ACYWLJ6RQZ9BQ&q=leeds"
 
 # construct the URL string for the API call
 url = base + city + "," + country + "?key=" + api_key + "&" + elements
@@ -38,10 +38,13 @@ print(temp_data)
 df = pd.DataFrame(temp_data)
 
 # using matplotlib plot the 3 data sets: (tempmin,temp,tempmax) as line graphs
-
+print(df)
 df.plot()
 
 plt.show()
+
+plt.savefig("weather_chart.png", bbox_inches="tight")
+print("Saved weather_graph.png!")
 
 # annotate the graph with axis labels
 

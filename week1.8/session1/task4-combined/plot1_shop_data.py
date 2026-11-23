@@ -10,7 +10,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 # reading data & converting date into a datetime
-shop_data = pd.read_csv("shop_sales_data_one_month.csv")
+shop_data = pd.read_csv("/workspaces/semester-1-jakesh/week1.8/session1/task4-combined/shop_sales_data_one_month.csv")
 shop_data['Date'] = pd.to_datetime(shop_data['Date'])
 
 # Step 1: check that the data looks sensible - you should do this often!:
@@ -39,9 +39,9 @@ total_daily_sales = total_daily_sales["Total_Price"]
 print(total_daily_sales)
 
 # and once you're happy that you have a dataframe with the right stuff in it, you can plot it:
-total_daily_sales.plot(kind="line")
+chart = total_daily_sales.plot(title="total daily sales", xlabel="date", ylabel="sales", marker="o")
 # then finally, remember to plt.show() which displays the graph.
-plt.show()
+plt.savefig("sales_chart.png")
 
 
 # We can do the same to sort by category - this time, we can make a bar chart:

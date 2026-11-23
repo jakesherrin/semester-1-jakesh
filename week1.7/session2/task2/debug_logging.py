@@ -4,7 +4,7 @@ import logging
 
 def calculate_average(scores):
     # add logging configuration    
-    logging.basicConfig(filename='log.txt', filemode='w', level=logging.DEBUG)
+    logging.basicConfig(filename='/workspaces/semester-1-jakesh/week1.7/session2/task2/log.txt', filemode='w', level=logging.DEBUG)
     
     # you can turn the logging off
     # logging.disable(logging.CRITICAL)
@@ -15,11 +15,12 @@ def calculate_average(scores):
     total_score = sum(scores)
     total_assignments = len(scores)
     
-    # add debug logging here
+    logger.info(f"sum calculated as {total_score}")
+    logger.info(f"length of assignements is {total_assignments}")
     
-    average = total_score // total_assignments
+    average = total_score / total_assignments
     
-    # add a debug logging here
+    logger.info(f"Average is {average}")
     
     return round(average,2)
 

@@ -1,0 +1,4 @@
+INFO:root:calculate_average(): started
+INFO:root:sum calculated as 263
+INFO:root:length of assignements is 3
+INFO:root:Average is 87.66666666666667
