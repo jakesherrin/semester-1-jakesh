@@ -1,0 +1,1 @@
+SELECT name FROM rewards WHERE points_cost < 300 SORT BY points_cost DESC;
